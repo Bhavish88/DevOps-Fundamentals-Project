@@ -1,0 +1,53 @@
+====================================================
+         LINUX SYSTEM LOG MONITORING REPORT         
+====================================================
+Generated On : Thu Dec 10 10:56:56 UTC 2026
+Hostname     : ip-10-0-1-127
+====================================================
+
+[1] FAILED LOGIN ATTEMPTS:
+----------------------------------------------------
+
+[2] SSH LOGIN ACTIVITY:
+----------------------------------------------------
+2026-12-10T10:36:30.241807+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:36:30.251756+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-12-10T10:36:30.353870+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:39:34.597496+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-12-10T10:39:34.600987+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:39:48.660495+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-12-10T10:39:48.767640+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:47:46.679727+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-12-10T10:47:46.685534+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:47:46.696027+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-12-10T10:47:46.701011+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:56:56.148414+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-12-10T10:56:56.152107+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:56:56.161763+00:00 ip-10-0-1-127 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-12-10T10:56:56.161920+00:00 ip-10-0-1-127 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu/DevOps-Fundamentals-Project ; USER=root ; COMMAND=/usr/bin/grep -iE Accepted publickey|Accepted password|session opened|session closed /var/log/auth.log
+
+[3] SYSTEM ERRORS:
+----------------------------------------------------
+Dec 10 10:24:26 ubuntu kernel: piix4_smbus 0000:00:01.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+
+[4] WARNING MESSAGES:
+----------------------------------------------------
+Dec 10 10:24:32 ip-10-0-1-127 (cron)[660]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 10 10:24:33 ip-10-0-1-127 (irqbalance)[670]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 10 10:24:33 ip-10-0-1-127 kernel: nvme nvme0: using unchecked data buffer
+Dec 10 10:24:40 ip-10-0-1-127 chronyd[761]: System clock wrong by 1.150393 seconds
+Dec 10 10:24:41 ip-10-0-1-127 chronyd[761]: System clock was stepped by 1.150393 seconds
+Dec 10 10:26:05 ip-10-0-1-127 irqbalance[670]: Cannot change IRQ 26 affinity: Permission denied
+Dec 10 10:26:05 ip-10-0-1-127 irqbalance[670]: IRQ 26 affinity is now unmanaged
+Dec 10 10:26:39 ip-10-0-1-127 adduser[2406]: The user `syslog' is already a member of `adm'.
+Dec 10 10:27:15 ip-10-0-1-127 irqbalance[670]: Cannot change IRQ 25 affinity: Permission denied
+Dec 10 10:27:15 ip-10-0-1-127 irqbalance[670]: IRQ 25 affinity is now unmanaged
+Dec 10 10:27:20 ip-10-0-1-127 (cron)[7927]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Dec 10 10:27:20 ip-10-0-1-127 (acpid)[7932]: acpid.service: Referenced but unset environment variable evaluates to an empty string: OPTIONS
+Dec 10 10:27:20 ip-10-0-1-127 (irqbalance)[7941]: irqbalance.service: Referenced but unset environment variable evaluates to an empty string: IRQBALANCE_ARGS
+Dec 10 10:28:51 ip-10-0-1-127 irqbalance[7941]: Cannot change IRQ 25 affinity: Permission denied
+Dec 10 10:28:51 ip-10-0-1-127 irqbalance[7941]: IRQ 25 affinity is now unmanaged
+
+====================================================
+                   END OF REPORT                    
+====================================================
